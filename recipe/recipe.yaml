@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: llama-cloud
-  version: "2.20.0"
+  version: "2.21.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/llama_cloud-${{ version }}.tar.gz
-  sha256: 8a78db29764a50c0ef72987960806549df306892a19bb4f6ebcd5c048f22c186
+  sha256: 8c1baba236256db58af52c32f318789854bff704e40b4ae7781017bc14310f4e
 
 build:
   number: 0
